@@ -1,14 +1,46 @@
 @import "tailwindcss";
 
+@theme {
+  /* Tailwind utility colors (bg-primary, text-muted-foreground, etc.) */
+  --color-background: #121212;
+  --color-foreground: #ffffff;
+  --color-primary: #0d0d0d;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #1c1c1c;
+  --color-secondary-foreground: #ffffff;
+  --color-muted: #1c1c1c;
+  --color-muted-foreground: #a0a0a0;
+  --color-accent: #90532c;
+  --color-accent-foreground: #ffffff;
+  --color-border: #2a2a2a;
+  --color-input: #2a2a2a;
+  --color-ring: #90532c;
+  --color-card: #141414;
+  --color-card-foreground: #ffffff;
+  --color-destructive: #7f1d1d;
+  --color-destructive-foreground: #ffffff;
+  --color-popover: #121212;
+  --color-popover-foreground: #ffffff;
+  --font-display: "Libre Baskerville", serif;
+  --font-body: "Montserrat", sans-serif;
+}
+
 :root {
+  /* Brand shorthand vars used by existing components */
   --color-bg: #121212;
   --color-bg-secondary: #1c1c1c;
   --color-text: #ffffff;
   --color-text-secondary: #a0a0a0;
-  --color-accent: #90532c;
-  --color-border: #2a2a2a;
-  --font-display: "Libre Baskerville", serif;
-  --font-body: "Montserrat", sans-serif;
+
+  /* HSL values (no hsl() wrapper) for opacity/gradient syntax:
+     hsl(var(--primary) / 0.8) — used by Gallery4 overlay */
+  --primary: 0 0% 5%;
+  --primary-foreground: 0 0% 100%;
+  --muted-foreground: 0 0% 63%;
+  --accent: 26 53% 36%;
+  --accent-foreground: 0 0% 100%;
+  --border: 0 0% 16%;
+  --radius: 0.5rem;
 }
 
 html {
